@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>C++, Tarmoq va Internet bo'yicha Test</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="quiz-container">
+        <div id="quiz-box">
+            <div class="header">
+                <h1>Dasturlash va Tarmoqlar bo'yicha Test</h1>
+                <div class="progress" id="progress">Savol 1 / 20</div>
+            </div>
+            
+            <div class="question" id="question-text">Savol matni yuklanmoqda...</div>
+            
+            <div class="options-container" id="options-container">
+                </div>
+
+            <div class="controls">
+                <button id="next-btn" class="btn" disabled>Keyingisi</button>
+            </div>
+        </div>
+
+        <div id="result-box" class="result-container hide">
+            <h2>Test Yakunlandi!</h2>
+            <p class="score-text" id="score-text">Siz 20 ta savoldan 0 tasiga to'g'ri javob berdingiz.</p>
+            <button class="btn" id="restart-btn">Qayta urinish</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
